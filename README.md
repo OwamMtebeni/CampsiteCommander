@@ -17,7 +17,10 @@ Android app for managing camping gear. Built in Kotlin for mobile development pr
 
 ## 3. Logging Used
 Logging is implemented in `MainActivity.kt` using `Log.d()` and `Log.e()` to track:
-- Button clicks: "Add Gear button clicked"
+- Button clicks: "Add Gear button clicked"<img width="1920" height="1080" alt="Campsite (5)" src="https://github.com/user-attachments/assets/c05e48fc-fea7-4cd3-855c-ca03952e7633" />
+
 - Validation errors: "Empty field error"
-- Data added: "Gear item added: [item name]"
+- Data added: "Gear item added:"<img width="1920" height="1080" alt="Campsite (2)" src="https://github.com/user-attachments/assets/271e5be0-56b3-4417-959f-6c6eb526721f" />
+
+
 Check Logcat with filter `CampsiteCommander` to see output.
