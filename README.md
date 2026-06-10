@@ -3,7 +3,7 @@
 Android app for managing camping gear. Built in Kotlin for mobile development practicum.
 
 ## 1. How to Run
-1. Clone the repo: `git clone []`
+1. Clone the repo: `git clone [https://github.com/OwamMtebeni/CampsiteCommander]`
 2. Open in Android Studio > Let Gradle sync
 3. Run on emulator or physical device API 21+
 4. Use Android Studio Logcat to view logging output
